@@ -1,8 +1,6 @@
-# Receita · Consulta clínica
+# Receita.ai
 
 App de apoio à consulta (prescrições e medicamentos), feito para o celular. Funciona sem internet depois do primeiro acesso.
-
-> Ferramenta de apoio. Não substitui o julgamento clínico. Confira dose, indicação e contraindicações em fonte atualizada.
 
 ## Publicar no GitHub Pages
 

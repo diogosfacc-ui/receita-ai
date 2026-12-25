@@ -1,6 +1,6 @@
 {
-  "name": "Receita · Consulta clínica",
-  "short_name": "Receita",
+  "name": "Receita.ai",
+  "short_name": "Receita.ai",
   "description": "Apoio à consulta: prescrições e medicamentos",
   "lang": "pt-BR",
   "id": "./",
@@ -8,8 +8,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#ffffff",
-  "theme_color": "#137265",
+  "background_color": "#eef3f1",
+  "theme_color": "#0b5d47",
   "icons": [
     {
       "src": "icon-192.png",
