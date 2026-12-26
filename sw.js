@@ -1,5 +1,5 @@
 // Funciona sem internet. Com internet, busca sempre a versão mais nova.
-const CACHE='receita-v16';
+const CACHE='receita-v17';
 const FILES=['./','index.html','manifest.webmanifest','apple-touch-icon.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('receita-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
